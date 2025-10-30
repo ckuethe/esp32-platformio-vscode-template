@@ -1,0 +1,16 @@
+# platformio binary packages
+.pio
+
+# VSCode settings, unless otherwise excepted
+.vscode
+
+# the platformio virtualenv
+platformio
+
+# VIM swaps
+.*.sw?
+
+# backups and old junk
+*.bak
+*.old
+*~
